@@ -8,7 +8,7 @@ Projeto pessoal para acompanhar minhas notas por disciplina e por semestre do cu
 
 Uma calculadora feita no Notion, com uma tabela para cada semestre (1º ao 6º) e outra para as optativas. Cada disciplina registra as notas dos módulos e da avaliação presencial, e a tabela calcula a nota final em diferentes cenários ("conta com 2, 3, 4 ou 5 módulos").
 
-Página no Notion: _[colar aqui o link da página publicada]_
+Página no Notion: https://sarahlawall.notion.site/Atividades-e-Provas-8a7c5a6043778316b3f2812c87b280ac?source=copy_link
 
 ## Dados
 
