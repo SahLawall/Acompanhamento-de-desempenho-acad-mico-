@@ -1,16 +1,16 @@
-# Calculadora de média acadêmica – UFMS (Ciência de Dados)
+## 💻 Calculadora de média acadêmica – UFMS (Ciência de Dados) 💻
 
 Projeto pessoal para acompanhar minhas notas por disciplina e por semestre do curso de Tecnologia em Ciência de Dados (UFMS, EAD).
 
-**Status:** em andamento
+**Status:** em andamentoˎˊ˗
 
-## O que é
+## O que é  ⸝⸝ ⟡
 
 Uma calculadora feita no Notion, com uma tabela para cada semestre (1º ao 6º) e outra para as optativas. Cada disciplina registra as notas dos módulos e da avaliação presencial, e a tabela calcula a nota final em diferentes cenários ("conta com 2, 3, 4 ou 5 módulos").
 
-Página no Notion: https://sarahlawall.notion.site/Atividades-e-Provas-8a7c5a6043778316b3f2812c87b280ac?source=copy_link
+🔗Página no Notion: https://sarahlawall.notion.site/Atividades-e-Provas-8a7c5a6043778316b3f2812c87b280ac?source=copy_link
 
-## Dados
+## Dados ⸝⸝ ⟡
 
 `dados/notas_por_disciplina.csv` reúne todas as tabelas em um único arquivo, exportado do Notion e padronizado para análise (nomes de colunas sem acento, decimais com ponto).
 
@@ -26,11 +26,11 @@ Página no Notion: https://sarahlawall.notion.site/Atividades-e-Provas-8a7c5a604
 | `conta_com_N_modulos` | Nota final se a disciplina contasse N módulos |
 | `status` | `avaliada`, `em andamento` ou `sem dados` (disciplinas ainda não cursadas) |
 
-## Fórmula dos cenários
+## Fórmula dos cenários ⸝⸝ ⟡
 
 ```
 conta_com_N_modulos = 0,58 × (soma dos N primeiros módulos ÷ N) + 0,42 × avaliação presencial
 ```
-## Ferramentas
+## Ferramentas ⸝⸝ ⟡
 
 Notion · CSV · (próximos passos: Power BI, Python/pandas)
